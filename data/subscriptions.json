@@ -1,0 +1,8 @@
+[
+  {
+    "city": "Delhi",
+    "threshold": 200,
+    "channel": "telegram",
+    "target": ""
+  }
+]
